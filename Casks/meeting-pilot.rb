@@ -1,6 +1,6 @@
 cask "meeting-pilot" do
-  version "0.4.0"
-  sha256 "f4d433269e1815b5d0ab17898149be4389baa709dffe9b759b080b1a972a0fb1"
+  version "0.5.1"
+  sha256 "d804383023ef20399b8f292642a73b7fa0a813de23f45e34cd969018f46bcdf9"
 
   url "https://github.com/mard4/meeting-pilot/releases/download/v#{version}/MeetingPilot.dmg"
   name "Meeting Pilot"
